@@ -48,4 +48,4 @@ function canEnter(age, hasTicket) {
     }
 }
 
-console.log { ${grade}, ${ageGroup}, ${sign}, ${discount}, ${canEnter} }
+export { ${grade}, ${ageGroup}, ${sign}, ${discount}, ${canEnter} }
