@@ -11,6 +11,13 @@ function grade(score) {
 }
 
 function ageGroup(age) {
+    if (age < 13) {
+        return "child"
+    } else if  (age < 20) {
+        return "teen"
+    } else {
+        return "adult"
+    }
 
 }
 
