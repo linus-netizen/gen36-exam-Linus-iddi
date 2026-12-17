@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact us</title>
+</head>
+<body>
+  <h1>Contact us</h1>
+
+  <form action="/contact" method="post" >
+    <!-- Step 2: name box -->
+     <p>
+      <label for="name"> Name</label>
+      <input id="name" type="text" name="name" required>
+    </p>
+     
+    <!-- Step 3: email box -->
+     <p>
+      <label for="email">Email</label>
+      <input id="email" type="email" required placeholder="yourname@mail.com" >
+     </p>
+    <!-- Step 4: message box -->
+    <p>
+       <label for="message" >Message</label>
+       <textarea id="message">type a message</textarea>
+    </p>
+    <!-- Step 5: the topic list and the Send button -->
+
+    <label for="topic">Choose one</label>
+    <select id="topic">
+      <option>Tea bread</option>
+      <option>Butter bread</option>
+      <option>Sugar bread</option>
+    </select>
+
+    <button type="submit">Send</button>
+  </form>
+</body>
+</html>
