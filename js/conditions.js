@@ -23,21 +23,29 @@ function ageGroup(age) {
 
 function sign(n) {
     if (n > 0) {
-        return "positive";
+        return "positive"
     } else if (n < 0) {
-        return "negative";
+        return "negative"
     } else {
-        return "zero";
+        return "zero"
     }
 }
 
 
 function discount(total) {
-
+    if (total > 100) {
+        return total * 0.9
+    } else {
+        return total
+    }
 }
 
 function canEnter(age, hasTicket) {
-
+    if (age >= 18 && hasTicket === true) {
+        return true
+    } else {
+        return false
+    }
 }
 
-export { grade, ageGroup, sign, discount, canEnter };
+console.log { ${grade}, ${ageGroup}, ${sign}, ${discount}, ${canEnter} }
